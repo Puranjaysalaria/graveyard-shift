@@ -2,3 +2,6 @@
 .omega/
 tirion-settings.toml
 runs/tmp/
+coverage/
+dist/
+node_modules/
