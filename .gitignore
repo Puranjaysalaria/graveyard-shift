@@ -1,0 +1,4 @@
+.env
+.omega/
+tirion-settings.toml
+runs/tmp/
